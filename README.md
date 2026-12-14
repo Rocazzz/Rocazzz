@@ -19,7 +19,7 @@ Cada tarjeta muestra el hallazgo principal y lleva al repositorio con el código
 
 ## Con qué trabajo
 
-| | |
+| Área | Herramientas |
 |---|---|
 | **SQL** | JOINs, CTEs, funciones de ventana, modelado relacional, SQLite, MySQL |
 | **Python** | pandas, NumPy, scikit-learn, matplotlib, seaborn, pytest |
